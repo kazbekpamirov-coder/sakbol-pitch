@@ -6,7 +6,9 @@ SakBol — приложение, которое защищает человек�
 
 ## Открыть презентацию
 
-Откройте `index.html` в браузере Chrome или Edge. Если для репозитория включён GitHub Pages, презентация открывается по ссылке сайта.
+Откройте `index.html` в браузере Chrome или Edge или по ссылке сайта: https://kazbekpamirov-coder.github.io/sakbol-pitch/
+
+QR-код в презентации ведёт на приложение: https://kazbekpamirov-coder.github.io/sakbol/
 
 | Клавиша | Действие |
 | --- | --- |
